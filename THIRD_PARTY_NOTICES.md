@@ -11,3 +11,7 @@ The repository contains supplied STEP models. Their redistribution terms have no
 | Supplied `HC-SR04.IntLib` (reference only, excluded from version control) | User attachment; symbol `HC-SR04`, footprint `XCVR_HC-SR04`, four pins and 2.54 mm pitch. New sources preserve numbering and pitch, change TRIG/ECHO types to Input/Output, and author a vertical footprint with the supplied STEP. Source URL and author not supplied | Not documented |
 
 The footprint files include embedded STEP geometry, so their distribution also depends on the status of the corresponding models. The [MIT license](LICENSE) does not establish rights to third-party assets whose permissions are unknown.
+
+## Tracky components
+
+The five component families and eight embedded models come from the supplied Tracky1 libraries. The 1N5822 symbol retains Altium Content Vault source attribution. Redistribution terms for these sources and models are unverified. Confirm permissions before publishing.

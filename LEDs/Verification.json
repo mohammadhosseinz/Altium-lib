@@ -1,0 +1,9 @@
+{
+  "symbols": 1,
+  "footprints": 1,
+  "pins": 2,
+  "pin_pad_match": true,
+  "embedded_step_ids_checked": true,
+  "native_compile": "pending",
+  "physical_check": "pending"
+}

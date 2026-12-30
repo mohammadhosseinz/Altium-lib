@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Combined 19 symbols and 12 footprints in Altium-Lib.IntLib. Verified seven Category groups in Altium Designer 26.10.1 and documented installation, grouping and placement.
+
 - Added HC-SR04 editable SchLib/PcbLib and LibPkg with an embedded supplied STEP, vertical right-angle-header mounting, four-pin map, saved binary/model alignment checks, previews and English/Persian guides.
 - Registered HC-SR04 in the CSV index and documented the provenance of the supplied STEP/IntLib; preserved the existing SRF04 folder.
 - Reformatted the root README into a consistent four-module catalog, 3D gallery, preview links and verification table.

@@ -2,6 +2,12 @@
 
 Editable Altium Designer libraries for development boards and modules, with schematic symbols, PCB footprints, STEP models, pin maps and previews.
 
+## Tracky components
+
+[Resistors](R_Resistors/README.md) · [Capacitors](C_Capacitors/README.md) · [Diodes](Diodes/README.md) · [LEDs](LEDs/README.md) · [Connectors](Connectors/README.md)
+
+[Altium-Lib.LibPkg](Altium-Lib.LibPkg) combines 19 symbols and 12 footprints in one integrated library. See [Getting started](#getting-started) for installation and placement.
+
 ## Library catalog
 
 | Module | Description | Package | Documentation |
@@ -38,19 +44,37 @@ Each library guide embeds these previews and explains pin orientation, dimension
 
 ## Getting started
 
-1. Download or clone the complete folder for the required library.
-2. Keep `.SchLib` and `.PcbLib` together. Open the `.LibPkg` where provided, or add the source libraries to your Altium project.
-3. Select the documented symbol and footprint, transfer the part to your PCB and inspect the 3D view.
-4. Compare pin order, header spacing, holes, outline and mounting height with your actual module before fabrication.
+### Install the library
+
+- **If you have [Altium-Lib.IntLib](Project%20Outputs%20for%20Altium-Lib/Altium-Lib.IntLib)**, keep it in a permanent folder. In Altium Designer, choose **File → Open**, select the file and choose **Install Library** if prompted.
+- **If you want to rebuild from source**, extract it first. Open [Altium-Lib.LibPkg](Altium-Lib.LibPkg), right-click the project in **Projects** and choose **Compile Integrated Library**. The output is `Project Outputs for Altium-Lib/Altium-Lib.IntLib`. If it does not appear in **Components**, install it as described above.
+
+### Browse by category
+
+1. Open a schematic and choose **Panels → Components**. Select `Altium-Lib.IntLib` and clear any filters. The list should show **19 components**.
+2. Right-click **Design Item ID** and select **Enable Columns Grouping**. Right-click the header again, choose **Select Columns…**, click the eye beside **Category** and confirm with **OK**.
+3. Drag the **Category** column header onto the grouping bar above the list. Expand a group using the arrow beside its name.
+
+The seven groups are Capacitors, Connectors, Diodes, LEDs, Modules, Resistors and Sensors. Grouping is a local panel setting. Repeat these steps on each computer.
+
+### Place a component
+
+Expand **Resistors**, select `R_4K7` (4.7 kΩ) and click **Place**. Click on the schematic and press **Esc** to finish. In a PCB project, annotate the schematic and choose **Design → Update PCB Document**. Review the changes before executing them. Verify the footprint `RES1016-630X250` and press **3** in the PCB editor to inspect the model.
+
+For modules, search by **Design Item ID** using `ESP32_TYPEC_CH340_30P`, `DRV8833_MODULE`, `MINI_360_MODULE` or `HC_SR04_MODULE`.
 
 ## Verification
 
+Altium Designer 26.10.1 displayed all 19 components in seven groups. Check pin order, spacing, hole diameter and mounting clearance against your hardware before fabrication.
+
+**MINI-360:** The HW-187 model has 1.2 mm bores on a 16.4 × 10.4 mm pattern. The Tracky drill file specifies 1.0 mm holes at the same nominal spacing. Check the actual posts and finished board holes before ordering.
+
 | Module | Completed checks | Remaining checks |
 | --- | --- | --- |
-| ESP32 Type-C 30-pin | Pin/pad mapping and file structure | Native Altium compilation and hardware measurements |
-| DRV8833 | Pin/pad mapping and file structure | Native Altium opening and hardware measurements |
-| MINI-360 | Pin/pad mapping and STEP hole alignment | Native Altium and hardware measurements; supplied model is 18 × 12 mm versus supplier's 17 × 11 mm |
-| HC-SR04 | Pin/pad mapping, saved model transform, STEP header/pad alignment and embedded model identity | Native Altium, hardware measurements and STEP pin function orientation |
+| ESP32 Type-C 30-pin | Pin/pad mapping and file structure | Hardware measurements |
+| DRV8833 | Pin/pad mapping and file structure | Hardware measurements |
+| MINI-360 | Pin/pad mapping and STEP hole alignment | Hardware measurements; supplied model is 18 × 12 mm versus supplier's 17 × 11 mm |
+| HC-SR04 | Pin/pad mapping, saved model transform, STEP header/pad alignment and embedded model identity | Hardware measurements and STEP pin function orientation |
 
 Details and verification limits are recorded in each library guide and available `Verification.json` files.
 

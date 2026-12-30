@@ -1,5 +1,20 @@
-name,description,folder,schlib,pcblib,pins,has_3d_model,has_preview,verification_status
-ESP32_TypeC_30P,"ESP32 Type-C CH340 development board, 30 pins",ESP32_TypeC_30P/ESP32_TypeC_30P,ESP32_TypeC_30P.SchLib,ESP32_TypeC_30P.PcbLib,30,yes,yes,"structure checked; native Altium compile not verified"
-DRV8833,"DRV8833 motor driver module, 12 pins",DRV8833/DRV8833_Altium,DRV8833_Module.SchLib,DRV8833_Module.PcbLib,12,yes,yes,"structure checked; native Altium open not verified"
-MINI_360,"MINI-360 buck converter, supplied HW-187 18x12 mm model variant",MINI_360/MINI_360_Altium,MINI_360_Module.SchLib,MINI_360_Module.PcbLib,4,yes,yes,"pin/pad and STEP alignment checked; supplier size differs; native Altium not verified"
-HC_SR04,"HC-SR04 ultrasonic module, vertical right-angle-header mounting",SRF04/HC_SR04_Altium,HC_SR04_Module.SchLib,HC_SR04_Module.PcbLib,4,yes,yes,"pin/pad and STEP header alignment checked; native Altium not verified"
+name,description,folder,schlib,pcblib,pins,has_3d_model,has_preview,verification_status,category
+ESP32_TypeC_30P,"ESP32 Type-C CH340 development board, 30 pins",ESP32_TypeC_30P/ESP32_TypeC_30P,ESP32_TypeC_30P.SchLib,ESP32_TypeC_30P.PcbLib,30,yes,yes,structure checked; listed in Altium 26.10.1,Modules
+DRV8833,"DRV8833 motor driver module, 12 pins",DRV8833/DRV8833_Altium,DRV8833_Module.SchLib,DRV8833_Module.PcbLib,12,yes,yes,structure checked; listed in Altium 26.10.1,Modules
+MINI_360,"MINI-360 buck converter, supplied HW-187 18x12 mm model variant",MINI_360/MINI_360_Altium,MINI_360_Module.SchLib,MINI_360_Module.PcbLib,4,yes,yes,pin/pad and STEP alignment checked; supplier size differs; listed in Altium 26.10.1,Modules
+HC_SR04,"HC-SR04 ultrasonic module, vertical right-angle-header mounting",SRF04/HC_SR04_Altium,HC_SR04_Module.SchLib,HC_SR04_Module.PcbLib,4,yes,yes,pin/pad and STEP header alignment checked; listed in Altium 26.10.1,Sensors
+R_470R,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+R_1K2,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+R_2K,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+R_4K7,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+R_10K,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+R_15K,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+R_47K,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+R_100K,Resistors - RES1016-630X250,R_Resistors,Resistors.SchLib,Resistors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Resistors
+C_100nF_50V,Capacitors - CAPRR508-350X500X500,C_Capacitors,Capacitors.SchLib,Capacitors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Capacitors
+C_220uF_25V,Capacitors - CAPPR350-850X1300,C_Capacitors,Capacitors.SchLib,Capacitors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Capacitors
+CMP-02539-000009-1,Diodes - FP-1N5822-E3-54-MFG,Diodes,Diodes.SchLib,Diodes.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Diodes
+151033RS03000,LEDs - 151033RS03000,LEDs,LEDs.SchLib,LEDs.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,LEDs
+WEIDMULLER_1234680000,Connectors - WEIDMULLER_1234680000,Connectors,Connectors.SchLib,Connectors.PcbLib,6,yes,yes,structure checked - listed in Altium 26.10.1,Connectors
+WEIDMULLER_1760500000,Connectors - WEIDMULLER_1760500000,Connectors,Connectors.SchLib,Connectors.PcbLib,3,yes,yes,structure checked - listed in Altium 26.10.1,Connectors
+WEIDMULLER_1760490000,Connectors - WEIDMULLER_1760490000,Connectors,Connectors.SchLib,Connectors.PcbLib,2,yes,yes,structure checked - listed in Altium 26.10.1,Connectors

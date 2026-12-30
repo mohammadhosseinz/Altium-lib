@@ -48,3 +48,15 @@ work/
 scratch/
 tmp/
 temp/
+
+# Only the combined Tracky library is distributed.
+!/Project Outputs for Altium-Lib/
+/Project Outputs for Altium-Lib/*
+!/Project Outputs for Altium-Lib/Altium-Lib.IntLib
+/Tracky-Capacitors.LibPkg
+/Tracky-Connectors.LibPkg
+/Tracky-Diodes.LibPkg
+/Tracky-LEDs.LibPkg
+/Tracky-Modules.LibPkg
+/Tracky-Resistors.LibPkg
+/Tracky-Sensors.LibPkg
