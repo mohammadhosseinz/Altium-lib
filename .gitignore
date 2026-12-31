@@ -60,3 +60,5 @@ temp/
 /Tracky-Modules.LibPkg
 /Tracky-Resistors.LibPkg
 /Tracky-Sensors.LibPkg
+
+!/Releases/Tracky-v1.0.0/Tracky.IntLib

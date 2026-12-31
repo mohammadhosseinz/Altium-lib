@@ -1,6 +1,27 @@
 # Changelog
 
-## Unreleased
+## 1.1.0-rc.2 (2026-12-31)
+
+- Added six LED colors in five packages and five-band markings for all 121 axial values. Updated contacts, housings and JST VH details. The 145 new footprint variants reuse identical 2D geometry. Existing placed parts may require a library update.
+
+## 1.1.0-rc.1 (2026-12-31)
+
+- Added 53 components, 24 footprints and 19 STEP bodies to both TechRobot editions. Five plated holes have no physical body.
+- Added an internal BOM catalog, source and build checks, and a temporary PCB pad test with an intentional short as a control.
+- Set assembly and courtyard drawings on 411 generated patterns. Height values are estimates for the 406 modeled patterns. The original 12 footprints and frozen Tracky archive remain separate.
+- Added selected pin types and procurement fields. See [validation notes](docs/VALIDATION.md).
+
+### Earlier development
+
+- Embedded STEP bodies in 387 more footprints used by 947 catalog entries. Verified model links in both compiled editions.
+
+- Added 81 devices and 17 shared footprints to both editions. Complete now has 1,116 components and Essential has 221. Verified the embedded device libraries and 195 pad assignments.
+
+- Added 357 connector patterns, including 61 in Essential. Rebuilt and verified Complete (1,035 components) and Essential (140 components).
+
+- Added 183 capacitor variants and ten footprints. This brought Complete to 678 components and Essential to 79.
+
+- Added TechRobot.LibPkg with 495 components. The 476 additions include 113 axial and 363 chip resistors across three new footprints. Tracky v1.0.0 remains separate.
 
 - Combined 19 symbols and 12 footprints in Altium-Lib.IntLib. Verified seven Category groups in Altium Designer 26.10.1 and documented installation, grouping and placement.
 

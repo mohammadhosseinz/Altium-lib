@@ -15,3 +15,15 @@ The footprint files include embedded STEP geometry, so their distribution also d
 ## Tracky components
 
 The five component families and eight embedded models come from the supplied Tracky1 libraries. The 1N5822 symbol retains Altium Content Vault source attribution. Redistribution terms for these sources and models are unverified. Confirm permissions before publishing.
+
+## Embedded package models added in December 2026
+
+The [KiCad 3D library](https://gitlab.com/kicad/libraries/kicad-packages3D) supplied STEP geometry for the generated libraries. TechRobot adjusted color assignments for the 1.1.0-rc.2 preview, with six lens variants per LED package. Adapted KiCad models retain the original library terms. Credit goes to the KiCad library contributors and individual authors named in the embedded STEP headers. See the [KiCad library license and exception](https://www.kicad.org/libraries/license/) and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Connectors use the reference names in [Packages.csv](Libraries/Connectors/Packages.csv). The nine JST VH top-entry models are original simplified envelopes based on the [VH drawing, page 3](https://media.digikey.com/pdf/Data%20Sheets/JST%20PDFs/eVH.doc.pdf). They omit latch details and the mating plug.
+- Devices use the reference column in [Pin_Mapping.csv](Libraries/Devices/Pin_Mapping.csv). TechRobot adapted the KiCad StepUp SW_PUSH_6mm_H8mm model for TR_6mm_H8p5 by raising the actuator top 0.5 mm. This adaptation is provided under CC BY-SA 4.0.
+- Chip resistors and capacitors use the corresponding R and C 0603, 0805 and 1206 Metric models. Aluminum capacitors use CP_Elec 5x5.4, 6.3x5.4, 8x10.5 and 10x10.5 and CP_Radial D5.0 P2.00, D6.3 P2.50 and D10.0 P5.00 (mm).
+
+## Device additions in 1.1.0-rc.1
+
+The additional land patterns, fabrication outlines and pin assignments use the KiCad 10 [footprint](https://gitlab.com/kicad/libraries/kicad-footprints) and [symbol](https://gitlab.com/kicad/libraries/kicad-symbols) libraries as references. Credit goes to the KiCad library contributors under the library terms above. The Altium patterns use simplified pads, rectangular courtyard envelopes and new drawings. The 19 additional STEP files use KiCad geometry with selected color changes. Axial models use the original supplied resistor geometry with rebuilt coating segments and value-dependent bands. Original third-party redistribution caveats still apply. The device pin map records each footprint reference.

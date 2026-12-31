@@ -4,14 +4,14 @@ Symbols use short names. Existing Tracky designs may need relinking by value. Me
 
 | Symbol | Footprint | Pins |
 |---|---|---:|
-| R_470R | RES1016-630X250 | 2 |
-| R_1K2 | RES1016-630X250 | 2 |
-| R_2K | RES1016-630X250 | 2 |
-| R_4K7 | RES1016-630X250 | 2 |
+| R_470R | AX_470R_P1016 | 2 |
+| R_1K2 | AX_1K2_P1016 | 2 |
+| R_2K | AX_2K_P1016 | 2 |
+| R_4K7 | AX_4K7_P1016 | 2 |
 | R_10K | RES1016-630X250 | 2 |
-| R_15K | RES1016-630X250 | 2 |
-| R_47K | RES1016-630X250 | 2 |
-| R_100K | RES1016-630X250 | 2 |
+| R_15K | AX_15K_P1016 | 2 |
+| R_47K | AX_47K_P1016 | 2 |
+| R_100K | AX_100K_P1016 | 2 |
 
 ## Pad layout
 

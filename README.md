@@ -1,12 +1,70 @@
-# Altium module libraries
+# TechRobot Altium Library
 
-Editable Altium Designer libraries for development boards and modules, with schematic symbols, PCB footprints, STEP models, pin maps and previews.
+[TechRobot.LibPkg](TechRobot.LibPkg) contains 1,169 schematic components across thirteen categories. The [axial and chip resistor series](Libraries/Resistors/README.md) covers E24 values from 10 Ω through 1 MΩ.
 
-## Tracky components
+## Release candidate 1.1.0-rc.2 (2026-12-31)
 
-[Resistors](R_Resistors/README.md) · [Capacitors](C_Capacitors/README.md) · [Diodes](Diodes/README.md) · [LEDs](LEDs/README.md) · [Connectors](Connectors/README.md)
+For course use, install only TechRobot-Essential.IntLib. The full edition includes the same selections. The [validation notes](docs/VALIDATION.md) explain what has been tested. Open the [BOM catalog](docs/BOM_CATALOG.csv) as text to preserve package codes. Generic values need a specific orderable part before purchase.
 
-[Altium-Lib.LibPkg](Altium-Lib.LibPkg) combines 19 symbols and 12 footprints in one integrated library. See [Getting started](#getting-started) for installation and placement.
+## Editions
+
+| Edition | Components | Project |
+| --- | ---: | --- |
+| Complete | 1,169 | [TechRobot.LibPkg](TechRobot.LibPkg) |
+| Essential | 274 | [TechRobot-Essential.LibPkg](TechRobot-Essential.LibPkg) |
+| Tracky v1.0.0 | 19 | [Frozen release](https://github.com/mohammadhosseinz/Altium-lib/releases/tag/Tracky_v1) |
+
+Essential includes the previous 221 symbols and all 53 additions in this release candidate. Filter the [catalog](LIBRARY_INDEX.csv) to Essential for the course selection. Complete includes both Essential and Extended rows. Install one general edition at a time to avoid duplicate IDs. Use the same build procedure for either project.
+
+## Design conventions
+
+IEEE Std 315-1975 is the symbol reference for new schematic work. Fixed resistors use a zigzag. Names, colors and BOM fields follow [project conventions](docs/CONVENTIONS.md). No library-wide certification is claimed.
+
+## Tracky v1.0.0
+
+Use the [Tracky release](https://github.com/mohammadhosseinz/Altium-lib/releases/tag/Tracky_v1) for the frozen 19-component library. Install Tracky.IntLib or extract Tracky-source.zip and open Tracky.LibPkg. GitHub’s automatic archives contain the base repository.
+
+## Component families
+
+[Resistors](Libraries/Resistors/README.md) · [Capacitors](Libraries/Capacitors/README.md) · [Diodes](Diodes/README.md) · [LEDs](LEDs/README.md) · [Connectors](Connectors/README.md)
+
+
+### Connectors
+
+Complete includes 360 connectors. The [original three](Connectors/README.md) and 61 of the [357 additional patterns](Libraries/Connectors/Packages.csv) are in Essential. Search for `J_HDR_1x02_P254` for a two-pin 2.54 mm header or `J_JST_XH_1x02_P250` for a two-pin 2.50 mm XH connector.
+
+The additions include 136 headers, 136 sockets, 40 JST connectors and 45 terminal blocks. The [pin map](Libraries/Connectors/Pin_Mapping.csv) lists pad centers, dimensions and drill sizes in millimeters. All 8,009 pin and pad pairs were checked against this map. The new patterns include embedded STEP models. Check pin 1, mating direction, finished hole size and body clearance against the actual part before fabrication.
+
+### Engineering and lab components
+
+| New family | Added | Search example |
+| --- | ---: | --- |
+| Microcontrollers, interface ICs, amplifiers, comparator and timer | 9 | U_STM32F103C8Tx_LQFP48, U_ATmega328P-P_DIP28, U_NE555P_DIP8 |
+| Switching and linear regulators | 7 | U_LM2596T-5_TO220_5, U_AMS1117-3p3_SOT223 |
+| MOSFETs | 4 | Q_AO3400A_SOT23 |
+| Optocoupler, temperature sensor and wireless module | 3 | U_PC817_DIP4, U_DS18B20_TO92, U_ESP-12E_ESP12 |
+| Plated mounting holes and loop test point | 6 | H_M3_3p2mm, TP_Loop_Loop_D1 |
+| Fuse and unidirectional TVS diodes | 6 | F_Fuse_Fuse1206, D_SMBJ12A_SMB |
+| Inductors and ferrite beads | 12 | L_1uH_L0805 |
+| Crystals and buzzer | 6 | Y_16MHz_HC49U, BZ_Buzzer_D12P76 |
+
+Connect both AMS1117 output pins (2 and tab 4) to the same output net. Keep copper clear of the ESP-12E antenna according to the module drawing. The footprint does not enforce that clearance. Plated mounting holes are electrical pads and do not include mounting hardware.
+
+### Diodes, LEDs, transistors, regulators and switches
+
+Both editions include these 81 additions. In **Components**, clear the search box, select your installed edition and search by Design Item ID.
+
+| Family | Added | Example ID | Pin order |
+| --- | ---: | --- | --- |
+| Signal, rectifier, Schottky and Zener diodes | 25 | `D_1N4007_DO41_P1016` | 1 K, 2 A |
+| Six LED colors in five packages | 30 | `LED_Green_0805` | 1 K, 2 A |
+| BC546 through BC550 and BC556 through BC560 | 10 | `Q_BC547_TO92_CBE` | 1 C, 2 B, 3 E |
+| L78 positive regulators | 9 | `U_L7805_TO220` | 1 IN, 2 GND, 3 OUT |
+| Normally open 6 mm push buttons | 7 | `SW_Push_6mm_H4p3` | Two pads per contact |
+
+The [pin map](Libraries/Devices/Pin_Mapping.csv) lists 467 physical pad assignments across 66 footprints. For a switch, pads with the same number are internally connected. Use contacts 1 and 2 for opposite sides of the circuit.
+
+These are draft patterns with embedded STEP models. Pad positions and sizes use local KiCad 10 footprint references with rectangular SMD lands and simplified outlines. Check lead order, polarity, body clearance and the actual manufacturer drawing before fabrication. The L78 supply pins use Power. Altium ERC cannot distinguish supply input from supply output using this type alone. The compiled sources and pad map were checked digitally. A schematic-to-PCB placement test and physical fit checks remain open.
 
 ## Library catalog
 
@@ -46,26 +104,40 @@ Each library guide embeds these previews and explains pin orientation, dimension
 
 ### Install the library
 
-- **If you have [Altium-Lib.IntLib](Project%20Outputs%20for%20Altium-Lib/Altium-Lib.IntLib)**, keep it in a permanent folder. In Altium Designer, choose **File → Open**, select the file and choose **Install Library** if prompted.
-- **If you want to rebuild from source**, extract it first. Open [Altium-Lib.LibPkg](Altium-Lib.LibPkg), right-click the project in **Projects** and choose **Compile Integrated Library**. The output is `Project Outputs for Altium-Lib/Altium-Lib.IntLib`. If it does not appear in **Components**, install it as described above.
+For the course, open only `TechRobot-Essential.IntLib` and choose **Install Library**. For the full catalog, use `TechRobot.IntLib` instead. If you already have the compiled file, skip the build step.
+
+To build from source, open `TechRobot-Essential.LibPkg` or `TechRobot.LibPkg` in Altium Designer. In the Projects panel, right-click the project and choose **Compile Integrated Library**. Open the matching IntLib under Project Outputs for the selected project and choose **Install Library** if prompted.
 
 ### Browse by category
 
-1. Open a schematic and choose **Panels → Components**. Select `Altium-Lib.IntLib` and clear any filters. The list should show **19 components**.
-2. Right-click **Design Item ID** and select **Enable Columns Grouping**. Right-click the header again, choose **Select Columns…**, click the eye beside **Category** and confirm with **OK**.
-3. Drag the **Category** column header onto the grouping bar above the list. Expand a group using the arrow beside its name.
+1. Open **Panels > Components** and select the installed library. Clear any active search.
+2. Right-click a column heading and enable **Enable Columns Grouping**. Open **Select Columns** and use the eye icons to show Category, Subcategory, Mounting, Package and Value. Confirm with **OK**.
+3. Drag **Category**, **Subcategory**, **Mounting** and **Package** onto the grouping bar in that order. Keep **Value** in the table.
+4. Expand **Passives > Resistors > SMD > 0805** or search for R_10K_0805. The axial equivalent retains its original ID, R_10K.
 
-The seven groups are Capacitors, Connectors, Diodes, LEDs, Modules, Resistors and Sensors. Grouping is a local panel setting. Repeat these steps on each computer.
+The four-level view was tested on TechRobot.IntLib in Altium Designer 26.10.1. Grouping is a local panel setting. Configure it for each library as needed. The categories are Audio, Connectors, ICs, Mechanical, Modules, Optoelectronics, Passives, Power, Protection, Semiconductors, Sensors, Switches and Timing.
 
 ### Place a component
 
-Expand **Resistors**, select `R_4K7` (4.7 kΩ) and click **Place**. Click on the schematic and press **Esc** to finish. In a PCB project, annotate the schematic and choose **Design → Update PCB Document**. Review the changes before executing them. Verify the footprint `RES1016-630X250` and press **3** in the PCB editor to inspect the model.
+Expand **Passives > Resistors > THT > Axial**, select `R_4K7` (4.7 kΩ) and click **Place**. Click on the schematic and press **Esc** to finish. In a PCB project, annotate the schematic and choose **Design → Update PCB Document**. Review the changes before executing them. Verify the footprint `AX_4K7_P1016` and press **3** in the PCB editor to inspect the model.
 
 For modules, search by **Design Item ID** using `ESP32_TYPEC_CH340_30P`, `DRV8833_MODULE`, `MINI_360_MODULE` or `HC_SR04_MODULE`.
 
+## 3D models
+
+![Sample placement rendered with the embedded STEP models](docs/TechRobot_3D.png)
+
+KiCad render of a demonstration layout using the embedded STEP files. Lighting and color presentation vary in Altium. Review footprint updates before applying an ECO.
+
+Complete contains 563 modeled footprints out of 568. Essential contains 159 out of 164. The five plated holes intentionally have no STEP bodies. After installing the updated IntLib, place a fresh component and press **3** in the PCB editor. Existing placed components may retain older footprints.
+
+The JST VH models include tapered posts and molded ribs. Metal, resin and ceramic finishes are illustrative. Radial capacitor models are shifted to center their leads on the pads. Each LED color uses its own lens model. All 121 axial values have five-band 1% markings. See [model sources and exceptions](THIRD_PARTY_NOTICES.md).
+
+Compiled footprint links and compressed model data were checked for both editions. Check mating clearance, orientation and height against the selected part. The new height values are derived from STEP coordinates and are estimates. Check the manufacturer maximum dimensions before using height rules.
+
 ## Verification
 
-Altium Designer 26.10.1 displayed all 19 components in seven groups. Check pin order, spacing, hole diameter and mounting clearance against your hardware before fabrication.
+Altium Designer 26.10.1 compiled 1,169 components in Complete and 274 in Essential. Complete contains 121 references per chip resistor footprint. Chip footprints include embedded STEP models and await board testing. Check pin order, spacing, hole diameter and mounting clearance against your hardware before fabrication.
 
 **MINI-360:** The HW-187 model has 1.2 mm bores on a 16.4 × 10.4 mm pattern. The Tracky drill file specifies 1.0 mm holes at the same nominal spacing. Check the actual posts and finished board holes before ordering.
 
